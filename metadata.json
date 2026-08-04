@@ -1,0 +1,6 @@
+{
+  "name": "SupportBot Analytics",
+  "description": "An AI customer support chatbot interface with real-time analytics and problem resolution tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
