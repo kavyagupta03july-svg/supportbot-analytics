@@ -25,8 +25,6 @@ Database: (MongoDB / PostgreSQL / MySQL)
 Analytics: (Custom logic / Pandas / BI tools)
 Frontend (optional): React / Angular / Vue
 ⚙️ Installation
-# Clone the repository
-git clone https://github.com/your-username/supportbot-analytics.git
 
 # Navigate to project
 cd supportbot-analytics
